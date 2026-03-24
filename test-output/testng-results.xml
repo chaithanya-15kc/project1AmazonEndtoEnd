@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="2" ignored="0" total="5" passed="2" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered and login is successful]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on account and List and Click on signout is successful]]>
+    </line>
+    <line>
+      <![CDATA[Test Case 2 is Pass as Assertion is alos Pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered successfully]]>
+    </line>
+    <line>
+      <![CDATA[TC1 pass and assertion is also pass]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered and login is successful]]>
+    </line>
+    <line>
+      <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered and login is successful]]>
+    </line>
+    <line>
+      <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+    </line>
+    <line>
+      <![CDATA[Browser and URL launched successfully]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered and login is successful]]>
+    </line>
+    <line>
+      <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-12T18:08:57 IST" name="Suite" finished-at="2026-03-12T18:12:47 IST" duration-ms="230019">
+    <groups>
+    </groups>
+    <test started-at="2026-03-12T18:08:57 IST" name="Test" finished-at="2026-03-12T18:12:47 IST" duration-ms="230019">
+      <class name="pacakage1.MavenAmazonProject.TC2_LoginToAmazonAndLogout">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC2_LoginToAmazonAndLogout@30f842ca]" started-at="2026-03-12T18:08:57 IST" name="launchBrowser" finished-at="2026-03-12T18:09:32 IST" duration-ms="34832" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="withValidCredentialsLogout()[pri:0, instance:pacakage1.MavenAmazonProject.TC2_LoginToAmazonAndLogout@30f842ca]" started-at="2026-03-12T18:09:32 IST" name="withValidCredentialsLogout" finished-at="2026-03-12T18:09:49 IST" duration-ms="16823" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered and login is successful]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on account and List and Click on signout is successful]]>
+            </line>
+            <line>
+              <![CDATA[Test Case 2 is Pass as Assertion is alos Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentialsLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC2_LoginToAmazonAndLogout@30f842ca]" started-at="2026-03-12T18:09:49 IST" name="closeBrowser" finished-at="2026-03-12T18:10:00 IST" duration-ms="10386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- pacakage1.MavenAmazonProject.TC2_LoginToAmazonAndLogout -->
+      <class name="pacakage1.MavenAmazonProject.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@3e0e1046]" started-at="2026-03-12T18:10:00 IST" name="launchBrowser" finished-at="2026-03-12T18:10:21 IST" duration-ms="21573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="withValidCredentials()[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@3e0e1046]" started-at="2026-03-12T18:10:21 IST" name="withValidCredentials" finished-at="2026-03-12T18:10:29 IST" duration-ms="7538" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered successfully]]>
+            </line>
+            <line>
+              <![CDATA[TC1 pass and assertion is also pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@3e0e1046]" started-at="2026-03-12T18:10:29 IST" name="closeBrowser" finished-at="2026-03-12T18:10:30 IST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- pacakage1.MavenAmazonProject.TC1_LoginToAmazon -->
+      <class name="pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:10:30 IST" name="launchBrowser" finished-at="2026-03-12T18:10:41 IST" duration-ms="10940" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method retried="true" signature="withValidCredentialsSearchCartLogout()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:10:41 IST" name="withValidCredentialsSearchCartLogout" finished-at="2026-03-12T18:11:12 IST" duration-ms="30951" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a6aae33565ec69b706d4e45d63be6224, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61945}, goog:processID: 10660, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61945/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6aae33565ec69b706d4e45d63be6224]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a6aae33565ec69b706d4e45d63be6224, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61945}, goog:processID: 10660, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61945/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6aae33565ec69b706d4e45d63be6224
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+at pacakage1.MavenAmazonProject.ProductPage.wishListAddition(ProductPage.java:33)
+at pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout.withValidCredentialsSearchCartLogout(TC3_LoginSearchingWishlistAddToCartLogout.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered and login is successful]]>
+            </line>
+            <line>
+              <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentialsSearchCartLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:11:12 IST" name="closeBrowser" finished-at="2026-03-12T18:11:12 IST" duration-ms="634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:11:12 IST" name="launchBrowser" finished-at="2026-03-12T18:11:23 IST" duration-ms="10789" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method retried="true" signature="withValidCredentialsSearchCartLogout()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:11:23 IST" name="withValidCredentialsSearchCartLogout" finished-at="2026-03-12T18:11:55 IST" duration-ms="32029" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [551074b2b5ce742e59fe6db007d9050c, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62051}, goog:processID: 6324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62051/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 551074b2b5ce742e59fe6db007d9050c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [551074b2b5ce742e59fe6db007d9050c, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62051}, goog:processID: 6324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62051/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 551074b2b5ce742e59fe6db007d9050c
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+at pacakage1.MavenAmazonProject.ProductPage.wishListAddition(ProductPage.java:33)
+at pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout.withValidCredentialsSearchCartLogout(TC3_LoginSearchingWishlistAddToCartLogout.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered and login is successful]]>
+            </line>
+            <line>
+              <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentialsSearchCartLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:11:55 IST" name="closeBrowser" finished-at="2026-03-12T18:11:56 IST" duration-ms="629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:11:56 IST" name="launchBrowser" finished-at="2026-03-12T18:12:15 IST" duration-ms="19680" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="withValidCredentialsSearchCartLogout()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:12:15 IST" name="withValidCredentialsSearchCartLogout" finished-at="2026-03-12T18:12:46 IST" duration-ms="31084" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ab6f6cb8fb95622a0a1ac5d97b7ec32, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62161}, goog:processID: 13636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62161/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ab6f6cb8fb95622a0a1ac5d97b7ec32]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@aria-label='Continue shopping']"}
+  (Session info: chrome=146.0.7680.71)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ab6f6cb8fb95622a0a1ac5d97b7ec32, findElement {value=//input[@aria-label='Continue shopping'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.71, chrome: {chromedriverVersion: 146.0.7680.72 (cb10bb07c0a5..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62161}, goog:processID: 13636, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62161/devtoo..., se:cdpVersion: 146.0.7680.71, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ab6f6cb8fb95622a0a1ac5d97b7ec32
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.click(Unknown Source)
+at pacakage1.MavenAmazonProject.ProductPage.wishListAddition(ProductPage.java:33)
+at pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout.withValidCredentialsSearchCartLogout(TC3_LoginSearchingWishlistAddToCartLogout.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched successfully]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered and login is successful]]>
+            </line>
+            <line>
+              <![CDATA[Searching the product(Laptop),clicking on the first result and moving the control to it is successful]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentialsSearchCartLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout@24c1b2d2]" started-at="2026-03-12T18:12:47 IST" name="closeBrowser" finished-at="2026-03-12T18:12:47 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- pacakage1.MavenAmazonProject.TC3_LoginSearchingWishlistAddToCartLogout -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
