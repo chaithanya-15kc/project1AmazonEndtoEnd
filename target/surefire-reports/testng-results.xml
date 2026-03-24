@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser and URL launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+    </line>
+    <line>
+      <![CDATA[UserName and Password has been entered successfully]]>
+    </line>
+    <line>
+      <![CDATA[TC1 pass and assertion is also pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-13T17:38:01 IST" name="Suite" finished-at="2026-03-13T17:38:53 IST" duration-ms="52068">
+    <groups>
+    </groups>
+    <test started-at="2026-03-13T17:38:01 IST" name="Test" finished-at="2026-03-13T17:38:53 IST" duration-ms="52068">
+      <class name="pacakage1.MavenAmazonProject.TC1_LoginToAmazon">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@5a45133e]" started-at="2026-03-13T17:38:01 IST" name="launchBrowser" finished-at="2026-03-13T17:38:44 IST" duration-ms="42229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="withValidCredentials()[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@5a45133e]" started-at="2026-03-13T17:38:44 IST" name="withValidCredentials" finished-at="2026-03-13T17:38:52 IST" duration-ms="8600" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser and URL launched sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Hoverover on account and List and Click on sigin is successful]]>
+            </line>
+            <line>
+              <![CDATA[UserName and Password has been entered successfully]]>
+            </line>
+            <line>
+              <![CDATA[TC1 pass and assertion is also pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:pacakage1.MavenAmazonProject.TC1_LoginToAmazon@5a45133e]" started-at="2026-03-13T17:38:53 IST" name="closeBrowser" finished-at="2026-03-13T17:38:53 IST" duration-ms="750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- pacakage1.MavenAmazonProject.TC1_LoginToAmazon -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
